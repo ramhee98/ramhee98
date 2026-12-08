@@ -44,7 +44,7 @@ Requirements Engineering (CPRE) · Agile Business Analysis · Stakeholder manage
 
 **[technium.ch](https://technium.ch)** — Swiss tech magazine covering Linux, self-hosting, hardware reviews and security. Self-hosted, running since 2019.
 
-**[Bündnertalk](https://buendnertalk.ch)** — Swiss German podcast with unscripted, heartfelt conversations. New episode every other Tuesday on Spotify, Apple Podcasts and YouTube.
+**[Bündnertalk](https://buendnertalk.ch)** — Swiss German podcast with unscripted, heartfelt conversations. New episode every other Thursday on Spotify, Apple Podcasts and YouTube.
 
 ### Open-source tools
 

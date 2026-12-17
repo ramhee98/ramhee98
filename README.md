@@ -71,8 +71,8 @@ Requirements Engineering (CPRE) · Agile Business Analysis · Stakeholder manage
 
 **Calendar & personal data**
 
-- **[CalendarTimeTracker](https://github.com/ramhee98/CalendarTimeTracker)** — privacy-conscious analytics that visualise how time is distributed across multiple `.ics` calendar sources, based only on when events happen, not what they are.
-- **[iCalSyncHub](https://github.com/ramhee98/iCalSyncHub)** — merges multiple iCal feeds into one hosted `.ics` file, with token management through a Streamlit web UI.
+- **[CalendarTimeTracker](https://github.com/ramhee98/CalendarTimeTracker)** — Streamlit app that shows where your time goes from your calendars' `.ics` feeds, with goals, reviews, focus analysis and trends. All data stays on your machine.
+- **[iCalSyncHub](https://github.com/ramhee98/iCalSyncHub)** — merges multiple iCal calendars into one self-hosted `.ics` feed, shared per person via expiring token links with Busy/Free, title-only or full detail. Managed through a Streamlit UI.
 - **Oura → iCal** — [oura-sleep-ical](https://github.com/ramhee98/oura-sleep-ical), [oura-activity-ical](https://github.com/ramhee98/oura-activity-ical) and [oura-tags-ical](https://github.com/ramhee98/oura-tags-ical) turn Oura Ring sleep, workouts and tags into calendar events; [go_to_bed](https://github.com/ramhee98/go_to_bed) plans bedtimes from my own sleep history.
 
 More in my [repositories](https://github.com/ramhee98?tab=repositories).
